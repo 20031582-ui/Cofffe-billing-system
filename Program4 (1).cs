@@ -73,6 +73,7 @@ namespace ConsoleApplication
                 Console.WriteLine("--------------------------------------------");
                 Console.WriteLine("------------------- BILL -------------------");
                 Console.WriteLine("--------------------------------------------");
+                Console.WriteLine("Date: {0}", DateTime.Now);
                 Console.WriteLine("Customer Name: {0}", customerName);
                 Console.WriteLine("Number Of Coffee Bags: {0}", numCoffeeBags);
                 Console.WriteLine("Total Cost Of Bags: {0:C}", totalCost);
@@ -80,7 +81,7 @@ namespace ConsoleApplication
                 Console.WriteLine("--------------------------------------------");
                 Console.WriteLine("Amount Payable: {0:C}", totalCost - discount);
                 Console.WriteLine("--------------------------------------------");
-
+                Console.WriteLine("Thank you for shopping with us!");
 
 
                 // Input User Choice
